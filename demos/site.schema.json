@@ -1,0 +1,216 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Dados da landing page",
+  "description": "Preencha e rode `node gerar.js` para gerar o index.html. Seções opcionais que ficarem de fora somem do site e do menu.",
+  "type": "object",
+  "required": ["negocio", "cores", "whatsapp", "hero"],
+  "definitions": {
+    "cor": { "type": "string", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$", "description": "Cor hexadecimal, ex.: #c9a45c" },
+    "titulo": { "type": "string", "description": "Primeira linha do título da seção." },
+    "tituloDestaque": { "type": "string", "description": "Segunda linha do título, na cor de destaque (itálico)." },
+    "rotulo": { "type": "string", "description": "Texto pequeno em caixa alta acima do título." },
+    "menu": { "type": "string", "description": "Nome do link desta seção no menu." },
+    "preco": { "type": ["number", "string"], "description": "Número (55 ou 89.9) ou texto livre (\"a partir de 40\")." }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "negocio": {
+      "type": "object",
+      "required": ["nome"],
+      "properties": {
+        "nome": { "type": "string", "description": "Nome principal (ex.: Cerrado)." },
+        "complemento": { "type": "string", "description": "Parte do nome em itálico (ex.: Barber Club)." },
+        "sigla": { "type": "string", "description": "Letra(s) do selo redondo do logo. Padrão: inicial do nome." },
+        "cidade": { "type": "string", "description": "Aparece no rodapé e no título da aba." },
+        "desde": { "type": ["number", "string"] }
+      }
+    },
+    "seo": {
+      "type": "object",
+      "properties": {
+        "titulo": { "type": "string", "description": "Título da aba e do Google." },
+        "descricao": { "type": "string", "description": "Descrição para Google e compartilhamento no WhatsApp." },
+        "url": { "type": "string", "description": "Endereço público do site (ex.: https://usuario.github.io/projeto/). Necessário para a imagem aparecer no WhatsApp." },
+        "imagem": { "type": "string", "description": "Imagem 1200x630 da prévia no WhatsApp/Instagram. Caminho relativo (og.png) ou URL completa." }
+      }
+    },
+    "moeda": { "type": "string", "default": "R$" },
+    "tema": { "enum": ["escuro", "claro"], "default": "escuro", "description": "Base de cores quando você não define todas em \"cores\"." },
+    "fontes": {
+      "description": "Estilo pronto (classico, elegante, moderno, forte) ou fontes próprias do Google Fonts.",
+      "oneOf": [
+        { "enum": ["classico", "elegante", "moderno", "forte"] },
+        {
+          "type": "object",
+          "required": ["titulos", "texto", "url"],
+          "properties": {
+            "titulos": { "type": "string", "description": "Nome da fonte dos títulos." },
+            "texto": { "type": "string", "description": "Nome da fonte do texto." },
+            "url": { "type": "string", "description": "Link do Google Fonts (css2) com as duas fontes." },
+            "italico": { "type": "boolean", "description": "false se a fonte de títulos não tem itálico." }
+          }
+        }
+      ]
+    },
+    "cores": {
+      "type": "object",
+      "required": ["destaque"],
+      "additionalProperties": false,
+      "properties": {
+        "destaque": { "$ref": "#/definitions/cor", "description": "Cor principal da marca (botões, detalhes)." },
+        "fundo": { "$ref": "#/definitions/cor" },
+        "fundoAlternativo": { "$ref": "#/definitions/cor", "description": "Fundo das seções intercaladas." },
+        "cartao": { "$ref": "#/definitions/cor", "description": "Fundo dos cards." },
+        "borda": { "$ref": "#/definitions/cor" },
+        "texto": { "$ref": "#/definitions/cor" },
+        "textoSuave": { "$ref": "#/definitions/cor", "description": "Textos secundários." },
+        "destaqueClaro": { "$ref": "#/definitions/cor", "description": "Opcional: calculado a partir do destaque." },
+        "destaqueEscuro": { "$ref": "#/definitions/cor", "description": "Opcional: calculado a partir do destaque." },
+        "textoSobreDestaque": { "$ref": "#/definitions/cor", "description": "Opcional: escolhido automaticamente (preto ou branco)." }
+      }
+    },
+    "whatsapp": {
+      "type": "object",
+      "required": ["numero"],
+      "properties": {
+        "numero": { "type": "string", "description": "55 + DDD + número. Pode ter espaços e traços: \"+55 (34) 99999-9999\"." },
+        "mensagem": { "type": "string", "description": "Mensagem que já vem escrita ao abrir o WhatsApp." },
+        "botaoMenu": { "type": "string", "default": "Agendar" }
+      }
+    },
+    "hero": {
+      "type": "object",
+      "required": ["titulo"],
+      "properties": {
+        "selo": { "type": "string", "description": "Linha pequena acima do título." },
+        "titulo": { "$ref": "#/definitions/titulo" },
+        "tituloDestaque": { "$ref": "#/definitions/tituloDestaque" },
+        "texto": { "type": "string" },
+        "botao": { "type": "string", "default": "Agendar pelo WhatsApp" },
+        "botaoSecundario": { "type": "string", "default": "Ver preços" },
+        "ornamento": { "type": ["boolean", "string"], "enum": [true, false, "tesoura", "carro", "pata"], "default": true, "description": "Desenho decorativo ao fundo: \"tesoura\", \"carro\" ou \"pata\". false esconde." },
+        "numeros": {
+          "type": "array",
+          "items": { "type": "object", "required": ["valor", "rotulo"], "properties": { "valor": { "type": "string" }, "rotulo": { "type": "string" } } }
+        }
+      }
+    },
+    "diferenciais": {
+      "type": "array",
+      "description": "Faixa logo abaixo da abertura.",
+      "items": {
+        "type": "object",
+        "required": ["titulo"],
+        "properties": {
+          "icone": { "enum": ["relogio", "cafe", "carro", "estrela", "tesoura", "cartao", "wifi", "local", "arCondicionado", "crianca", "calendario", "presente"] },
+          "titulo": { "type": "string" },
+          "texto": { "type": "string" }
+        }
+      }
+    },
+    "servicos": {
+      "type": "object",
+      "properties": {
+        "rotulo": { "$ref": "#/definitions/rotulo" },
+        "menu": { "$ref": "#/definitions/menu" },
+        "titulo": { "$ref": "#/definitions/titulo" },
+        "tituloDestaque": { "$ref": "#/definitions/tituloDestaque" },
+        "itens": {
+          "type": "array",
+          "items": { "type": "object", "required": ["titulo"], "properties": { "titulo": { "type": "string" }, "texto": { "type": "string" } } }
+        }
+      }
+    },
+    "precos": {
+      "type": "object",
+      "properties": {
+        "rotulo": { "$ref": "#/definitions/rotulo" },
+        "menu": { "$ref": "#/definitions/menu" },
+        "titulo": { "$ref": "#/definitions/titulo" },
+        "tituloDestaque": { "$ref": "#/definitions/tituloDestaque" },
+        "observacao": { "type": "string" },
+        "tituloLista": { "type": "string", "default": "Serviços" },
+        "avulsos": {
+          "type": "array",
+          "items": { "type": "object", "required": ["nome", "preco"], "properties": { "nome": { "type": "string" }, "preco": { "$ref": "#/definitions/preco" } } }
+        },
+        "planos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["nome", "preco"],
+            "properties": {
+              "nome": { "type": "string" },
+              "descricao": { "type": "string" },
+              "preco": { "$ref": "#/definitions/preco" },
+              "sufixo": { "type": "string", "description": "Ex.: /mês" },
+              "destaque": { "type": "boolean", "description": "Card com borda e botão na cor de destaque." },
+              "selo": { "type": "string", "description": "Etiqueta no topo do card (ex.: Mais escolhido)." },
+              "itens": { "type": "array", "items": { "type": "string" } },
+              "botao": { "type": "string", "default": "Agendar" },
+              "mensagem": { "type": "string", "description": "Mensagem de WhatsApp própria deste plano." }
+            }
+          }
+        }
+      }
+    },
+    "depoimentos": {
+      "type": "object",
+      "properties": {
+        "rotulo": { "$ref": "#/definitions/rotulo" },
+        "menu": { "$ref": "#/definitions/menu" },
+        "titulo": { "$ref": "#/definitions/titulo" },
+        "tituloDestaque": { "$ref": "#/definitions/tituloDestaque" },
+        "itens": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["nome", "texto"],
+            "properties": {
+              "nome": { "type": "string" },
+              "bairro": { "type": "string" },
+              "texto": { "type": "string" },
+              "estrelas": { "type": "integer", "minimum": 1, "maximum": 5, "default": 5 }
+            }
+          }
+        }
+      }
+    },
+    "localizacao": {
+      "type": "object",
+      "properties": {
+        "rotulo": { "$ref": "#/definitions/rotulo" },
+        "menu": { "$ref": "#/definitions/menu" },
+        "titulo": { "$ref": "#/definitions/titulo" },
+        "tituloDestaque": { "$ref": "#/definitions/tituloDestaque" },
+        "endereco": { "type": "array", "items": { "type": "string" }, "description": "Uma linha por item." },
+        "horarios": { "type": "array", "items": { "type": "string" }, "description": "Uma linha por item." },
+        "telefoneVisivel": { "type": "string", "description": "Como o número aparece escrito. Padrão: o número do WhatsApp." },
+        "instagram": { "type": "string", "description": "Usuário, com ou sem @." },
+        "email": { "type": "string" },
+        "mapa": { "type": "string", "description": "O que pesquisar no Google Maps (endereço ou nome do lugar)." }
+      }
+    },
+    "demo": {
+      "type": "object",
+      "description": "Só para sites de exemplo: faixa no topo avisando que é demonstração, com link para o SEU WhatsApp. Apague este bloco no site de um cliente.",
+      "required": ["texto", "numero"],
+      "properties": {
+        "texto": { "type": "string", "description": "Ex.: Site de exemplo feito para barbearias de Uberlândia." },
+        "botao": { "type": "string", "default": "Quero um assim" },
+        "numero": { "type": "string", "description": "Seu WhatsApp, 55 + DDD + número." },
+        "mensagem": { "type": "string", "description": "Mensagem que chega para você quando clicam." },
+        "credito": { "type": "string", "description": "Texto no rodapé (ex.: Site feito por Felipe Cunha). Opcional." }
+      }
+    },
+    "chamadaFinal": {
+      "type": "object",
+      "properties": {
+        "titulo": { "$ref": "#/definitions/titulo" },
+        "tituloDestaque": { "$ref": "#/definitions/tituloDestaque" },
+        "botao": { "type": "string", "default": "Chamar no WhatsApp" },
+        "mensagem": { "type": "string" }
+      }
+    }
+  }
+}

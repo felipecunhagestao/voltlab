@@ -1,0 +1,212 @@
+{
+  "negocio": {
+    "nome": "Cerrado",
+    "complemento": "Detail Studio",
+    "cidade": "Uberlândia – MG",
+    "desde": 2018
+  },
+  "seo": {
+    "titulo": "Cerrado Detail Studio · Estética Automotiva em Uberlândia",
+    "descricao": "Estética automotiva em Uberlândia-MG: lavagem detalhada, polimento, vitrificação, PPF e higienização. Peça seu orçamento pelo WhatsApp.",
+    "url": "https://felipecunhagestao.github.io/voltlab/demos/estetica-automotiva/",
+    "imagem": "og.jpg"
+  },
+  "tema": "escuro",
+  "fontes": "forte",
+  "cores": {
+    "fundo": "#0b0d10",
+    "fundoAlternativo": "#11151a",
+    "cartao": "#161b21",
+    "borda": "#232b34",
+    "texto": "#e8edf2",
+    "textoSuave": "#94a0ad",
+    "destaque": "#38b6ff"
+  },
+  "whatsapp": {
+    "numero": "5534900000000",
+    "mensagem": "Olá! Quero um orçamento para o meu carro."
+  },
+  "hero": {
+    "selo": "Uberlândia · MG · desde 2018",
+    "titulo": "Seu carro com brilho",
+    "tituloDestaque": "de zero quilômetro.",
+    "texto": "Polimento técnico, vitrificação e PPF feitos com hora marcada, produtos profissionais e cuidado de detalhista. Mande uma foto do carro e receba o orçamento no WhatsApp.",
+    "numeros": [
+      {
+        "valor": "4,9",
+        "rotulo": "nota no Google"
+      },
+      {
+        "valor": "3 mil+",
+        "rotulo": "carros atendidos"
+      },
+      {
+        "valor": "1 dia",
+        "rotulo": "na maioria dos serviços"
+      }
+    ],
+    "ornamento": "carro"
+  },
+  "diferenciais": [
+    {
+      "icone": "calendario",
+      "titulo": "Hora marcada",
+      "texto": "Seu carro entra na hora combinada."
+    },
+    {
+      "icone": "estrela",
+      "titulo": "Produtos profissionais",
+      "texto": "Linhas de detalhamento de alta performance."
+    },
+    {
+      "icone": "carro",
+      "titulo": "Leva e traz",
+      "texto": "Buscamos e devolvemos o carro em casa."
+    },
+    {
+      "icone": "cartao",
+      "titulo": "Até 10x no cartão",
+      "texto": "Pix, débito ou crédito."
+    }
+  ],
+  "servicos": {
+    "titulo": "Do lava ao vitrificado,",
+    "tituloDestaque": "cada detalhe conta.",
+    "itens": [
+      {
+        "titulo": "Lavagem detalhada",
+        "texto": "Lavagem técnica com shampoo neutro, descontaminação de rodas e acabamento em cada fresta."
+      },
+      {
+        "titulo": "Polimento técnico",
+        "texto": "Remove riscos superficiais, marcas de lavagem e devolve a profundidade da cor."
+      },
+      {
+        "titulo": "Vitrificação de pintura",
+        "texto": "Camada de proteção cerâmica com brilho intenso e água escorrendo sozinha."
+      },
+      {
+        "titulo": "PPF (película de proteção)",
+        "texto": "Filme transparente contra pedrinhas e riscos no capô, para-choque e faróis."
+      },
+      {
+        "titulo": "Higienização interna",
+        "texto": "Bancos, carpetes, teto e ar-condicionado limpos e sem cheiro."
+      },
+      {
+        "titulo": "Revitalização de faróis e plásticos",
+        "texto": "Faróis transparentes de novo e plásticos sem aquele aspecto ressecado."
+      }
+    ]
+  },
+  "precos": {
+    "titulo": "Valores",
+    "tituloDestaque": "sem surpresa.",
+    "observacao": "Preços de exemplo para carro de passeio. SUVs e picapes sob consulta pelo WhatsApp.",
+    "tituloLista": "Serviços avulsos",
+    "avulsos": [
+      {
+        "nome": "Lavagem detalhada",
+        "preco": 90
+      },
+      {
+        "nome": "Lavagem + cera",
+        "preco": 130
+      },
+      {
+        "nome": "Higienização interna completa",
+        "preco": 250
+      },
+      {
+        "nome": "Higienização do ar-condicionado",
+        "preco": 80
+      },
+      {
+        "nome": "Revitalização de faróis (par)",
+        "preco": 120
+      },
+      {
+        "nome": "Polimento comercial",
+        "preco": 450
+      },
+      {
+        "nome": "Polimento técnico",
+        "preco": 750
+      },
+      {
+        "nome": "Limpeza de motor",
+        "preco": 100
+      }
+    ],
+    "planos": [
+      {
+        "nome": "Vitrificação",
+        "descricao": "Polimento técnico + vitrificação da pintura, com garantia.",
+        "preco": 1490,
+        "botao": "Pedir orçamento",
+        "mensagem": "Olá! Quero um orçamento de vitrificação."
+      },
+      {
+        "nome": "Clube Brilho",
+        "descricao": "Assinatura mensal: carro sempre limpo, sem precisar lembrar.",
+        "preco": 199,
+        "sufixo": "/mês",
+        "destaque": true,
+        "selo": "Mais escolhido",
+        "itens": [
+          "2 lavagens detalhadas por mês",
+          "Aspiração e painel",
+          "10% off em polimento",
+          "Prioridade na agenda"
+        ],
+        "botao": "Quero assinar",
+        "mensagem": "Olá! Quero saber mais sobre o Clube Brilho."
+      }
+    ]
+  },
+  "depoimentos": {
+    "titulo": "Quem traz o carro",
+    "tituloDestaque": "não troca mais.",
+    "itens": [
+      {
+        "nome": "Marcelo R.",
+        "bairro": "Jardim Karaíba",
+        "estrelas": 5,
+        "texto": "Fiz a vitrificação na minha Hilux. Parece que saiu da concessionária e a chuva escorre sozinha."
+      },
+      {
+        "nome": "Ana P.",
+        "bairro": "Santa Mônica",
+        "estrelas": 5,
+        "texto": "Higienização interna com cadeirinha de bebê, ficou impecável e sem cheiro nenhum. Buscaram e trouxeram em casa."
+      },
+      {
+        "nome": "Thiago S.",
+        "bairro": "Granada",
+        "estrelas": 5,
+        "texto": "Mandei a foto no WhatsApp, recebi o orçamento em minutos e entregaram no mesmo dia."
+      }
+    ]
+  },
+  "localizacao": {
+    "titulo": "Fácil de chegar",
+    "tituloDestaque": "em Uberlândia.",
+    "endereco": [
+      "Av. João Naves de Ávila, 0000 · Santa Mônica",
+      "Uberlândia – MG"
+    ],
+    "horarios": [
+      "Seg a Sex · 8h às 18h",
+      "Sábado · 8h às 13h",
+      "Domingo · fechado"
+    ],
+    "telefoneVisivel": "(34) 90000-0000",
+    "instagram": "cerradodetail",
+    "mapa": "Av. João Naves de Ávila, Uberlândia - MG"
+  },
+  "chamadaFinal": {
+    "titulo": "Mande uma foto do seu carro",
+    "tituloDestaque": "e receba o orçamento.",
+    "botao": "Pedir orçamento no WhatsApp"
+  }
+}

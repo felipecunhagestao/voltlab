@@ -1,0 +1,212 @@
+{
+  "negocio": {
+    "nome": "Patas do Cerrado",
+    "complemento": "Banho & Tosa",
+    "cidade": "Uberlândia – MG",
+    "desde": 2019
+  },
+  "seo": {
+    "titulo": "Patas do Cerrado · Banho e Tosa em Uberlândia",
+    "descricao": "Banho e tosa em Uberlândia-MG com hora marcada, leva e traz e muito carinho. Veja os preços por porte e agende pelo WhatsApp.",
+    "url": "https://felipecunhagestao.github.io/voltlab/demos/banho-e-tosa/",
+    "imagem": "og.jpg"
+  },
+  "tema": "claro",
+  "fontes": "moderno",
+  "cores": {
+    "fundo": "#fbf8f3",
+    "fundoAlternativo": "#f3eee6",
+    "cartao": "#ffffff",
+    "borda": "#e7dfd3",
+    "texto": "#2a2622",
+    "textoSuave": "#6f665c",
+    "destaque": "#e0703a"
+  },
+  "whatsapp": {
+    "numero": "5534900000000",
+    "mensagem": "Olá! Quero agendar um banho para o meu pet."
+  },
+  "hero": {
+    "selo": "Uberlândia · MG · desde 2019",
+    "titulo": "Banho e tosa com",
+    "tituloDestaque": "carinho de família.",
+    "texto": "Seu pet volta cheiroso, tranquilo e lindo. Hora marcada, leva e traz no bairro e foto do antes e depois direto no seu WhatsApp.",
+    "numeros": [
+      {
+        "valor": "5,0",
+        "rotulo": "nota no Google"
+      },
+      {
+        "valor": "8 mil+",
+        "rotulo": "banhos dados"
+      },
+      {
+        "valor": "2h",
+        "rotulo": "tempo médio por pet"
+      }
+    ],
+    "ornamento": "pata"
+  },
+  "diferenciais": [
+    {
+      "icone": "calendario",
+      "titulo": "Hora marcada",
+      "texto": "Seu pet não fica horas esperando."
+    },
+    {
+      "icone": "carro",
+      "titulo": "Leva e traz",
+      "texto": "Buscamos e devolvemos em casa."
+    },
+    {
+      "icone": "arCondicionado",
+      "titulo": "Ambiente climatizado",
+      "texto": "Conforto até no calor de Uberlândia."
+    },
+    {
+      "icone": "estrela",
+      "titulo": "Produtos hipoalergênicos",
+      "texto": "Para peles sensíveis e filhotes."
+    }
+  ],
+  "servicos": {
+    "titulo": "Tudo que seu pet precisa",
+    "tituloDestaque": "para ficar lindo.",
+    "itens": [
+      {
+        "titulo": "Banho completo",
+        "texto": "Shampoo e condicionador certos para o pelo, secagem, limpeza de ouvidos e corte de unhas."
+      },
+      {
+        "titulo": "Tosa higiênica",
+        "texto": "Barriga, patinhas e partes íntimas aparadas para mais higiene e conforto."
+      },
+      {
+        "titulo": "Tosa na máquina ou tesoura",
+        "texto": "Do bebê ao padrão da raça, do jeito que você pedir."
+      },
+      {
+        "titulo": "Hidratação de pelo",
+        "texto": "Máscara nutritiva para pelos ressecados, embolados ou sem brilho."
+      },
+      {
+        "titulo": "Banho para gatos",
+        "texto": "Horário exclusivo, ambiente calmo e manejo sem estresse."
+      },
+      {
+        "titulo": "Leva e traz",
+        "texto": "Transporte seguro com caixa de transporte e motorista cuidadoso."
+      }
+    ]
+  },
+  "precos": {
+    "titulo": "Preços",
+    "tituloDestaque": "por porte.",
+    "observacao": "Preços de exemplo. Pelos muito embolados ou raças específicas, consulte pelo WhatsApp.",
+    "tituloLista": "Banho (com unhas e ouvidos)",
+    "avulsos": [
+      {
+        "nome": "Banho porte pequeno (até 10 kg)",
+        "preco": 50
+      },
+      {
+        "nome": "Banho porte médio (10 a 25 kg)",
+        "preco": 70
+      },
+      {
+        "nome": "Banho porte grande (acima de 25 kg)",
+        "preco": 95
+      },
+      {
+        "nome": "Banho + tosa higiênica (pequeno)",
+        "preco": 65
+      },
+      {
+        "nome": "Banho + tosa completa (pequeno)",
+        "preco": 90
+      },
+      {
+        "nome": "Banho em gato",
+        "preco": 80
+      },
+      {
+        "nome": "Hidratação de pelo",
+        "preco": 25
+      },
+      {
+        "nome": "Leva e traz (no bairro)",
+        "preco": 15
+      }
+    ],
+    "planos": [
+      {
+        "nome": "Pacote Mensal",
+        "descricao": "4 banhos no mês com preço fechado (porte pequeno).",
+        "preco": 170,
+        "sufixo": "/mês",
+        "destaque": true,
+        "selo": "Mais escolhido",
+        "itens": [
+          "4 banhos por mês",
+          "1 tosa higiênica inclusa",
+          "Leva e traz com desconto",
+          "Horário fixo garantido"
+        ],
+        "botao": "Quero o pacote",
+        "mensagem": "Olá! Quero saber do Pacote Mensal de banho."
+      },
+      {
+        "nome": "Dia de Spa",
+        "descricao": "Banho, tosa completa, hidratação e lacinho ou bandana.",
+        "preco": 130,
+        "botao": "Agendar spa",
+        "mensagem": "Olá! Quero agendar o Dia de Spa para o meu pet."
+      }
+    ]
+  },
+  "depoimentos": {
+    "titulo": "Quem vem uma vez",
+    "tituloDestaque": "vira família.",
+    "itens": [
+      {
+        "nome": "Juliana M.",
+        "bairro": "Tibery",
+        "estrelas": 5,
+        "texto": "Minha shih-tzu morria de medo de banho. Aqui ela entra abanando o rabo. E ainda mandam foto do antes e depois!"
+      },
+      {
+        "nome": "Carlos E.",
+        "bairro": "Santa Mônica",
+        "estrelas": 5,
+        "texto": "O leva e traz salvou minha rotina. Agendo pelo WhatsApp e o cachorro volta cheiroso sem eu sair do trabalho."
+      },
+      {
+        "nome": "Fernanda L.",
+        "bairro": "Jardim Patrícia",
+        "estrelas": 5,
+        "texto": "Primeiro lugar que deu banho no meu gato sem estresse. Atendimento com muito cuidado."
+      }
+    ]
+  },
+  "localizacao": {
+    "titulo": "Pertinho",
+    "tituloDestaque": "de você.",
+    "endereco": [
+      "Av. Segismundo Pereira, 0000 · Santa Mônica",
+      "Uberlândia – MG"
+    ],
+    "horarios": [
+      "Seg a Sex · 8h às 18h",
+      "Sábado · 8h às 14h",
+      "Domingo · fechado"
+    ],
+    "telefoneVisivel": "(34) 90000-0000",
+    "instagram": "patasdocerrado",
+    "mapa": "Av. Segismundo Pereira, Uberlândia - MG"
+  },
+  "chamadaFinal": {
+    "titulo": "Seu pet merece esse cheirinho.",
+    "tituloDestaque": "Agende hoje.",
+    "botao": "Agendar no WhatsApp"
+  }
+}
